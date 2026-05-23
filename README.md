@@ -1,1 +1,2 @@
-# Encryption-and-Decryption-System-with-Excel-
+# Cipher-System-with-Excel
+This is an Excel-based interactive tool that implements five classical transposition cipher methods: Rail Fence, Simple Transposition, Columnar with Keyword, Columnar with Block Size, and Myszkowski. The workbook is organized into dedicated sheets for each cipher, all accessible from a central Home navigation menu. Users enter a message and the required parameters — such as a keyword or number of rails — and the encryption and decryption results update automatically via Excel formulas, with no macros required. Input is padded with X where needed to complete grid rows. Uppercase input is recommended for consistent output.
